@@ -16,7 +16,7 @@
 
 ## About
 
-I’m **Anil**, a second-year **B.Tech Computer Science and Engineering** student interested in software development and practical problem-solving.
+I’m **Likitha Gowda**, a second-year **B.Tech Computer Science and Engineering** student interested in software development and practical problem-solving.
 
 I enjoy understanding how things work, experimenting with new technologies, and turning what I learn into useful projects. I’m currently strengthening my programming fundamentals while exploring both frontend and backend development.
 
